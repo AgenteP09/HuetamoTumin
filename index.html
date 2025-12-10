@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huetamo - Tu Mundo de Sabores</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Íconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            background: #f5f5f5;
+        }
+
+        .fondo {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                        url('img/fondo3.jpg') center/cover fixed no-repeat;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .navbar {
+            background: #8c4141 !important;
+        }
+
+        .navbar-toggler {
+            border: none;
+        }
+
+        .navbar-toggler-icon {
+            filter: brightness(0) invert(1);
+        }
+
+        .card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-title {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .content-wrapper {
+            flex: 1;
+        }
+
+        footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fondo">
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid">
+
+                <a class="navbar-brand fw-bold d-flex align-items-center text-white" href="#">
+                    <img src="img/logo.png" class="me-2" width="60" height="40">
+                    Huetamo Tumin
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHuetamo">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarHuetamo">
+                    <div class="ms-auto d-flex align-items-center gap-3">
+
+                        <ul class="navbar-nav">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+                                    Categorías
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Mariscos</a></li>
+                                    <li><a class="dropdown-item" href="#">Tacos</a></li>
+                                    <li><a class="dropdown-item" href="#">Antojitos</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#">Otros</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <form class="d-flex" style="width: 350px;">
+                            <input class="form-control me-2" type="search" placeholder="Buscar restaurantes...">
+                            <button class="btn btn-outline-light" type="submit">Buscar</button>
+                        </form>
+
+                        <a href="#" class="btn btn-light">Iniciar sesión</a>
+                        <a href="#" class="btn btn-warning fw-bold">Registrarse</a>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- CONTENIDO -->
+        <div class="content-wrapper">
+            <div class="container my-5">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <!-- TARJETA 1 -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/entronque.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title text-center">El Entronque</h5>
+                                <p>
+                                    <strong>Tipo de comida:</strong> Corrida<br>
+                                    <strong>Ubicación:</strong> Avenida Madero Sur<br>
+                                    <strong>Horario:</strong> 7:00 AM – 4:00 PM<br>
+                                    <strong>Servicio a domicilio:</strong> Sí<br>
+                                </p>
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-primary" onclick="location.href='detalle.html?negocio=entronque'">Leer más</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TARJETA 2 -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/entronque2.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title text-center">El Entronque II</h5>
+                                <p>
+                                    <strong>Tipo de comida:</strong> Corrida<br>
+                                    <strong>Ubicación:</strong> Camino a Cutzeo<br>
+                                    <strong>Horario:</strong> 7:00 AM – 4:00 PM<br>
+                                    <strong>Servicio a domicilio:</strong> Sí<br>
+                                </p>
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-primary" onclick="location.href='detalle.html?negocio=entronque2'">Leer más</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TARJETA 3 -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/iguanas.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title text-center">Iguanas Restaurante</h5>
+                                <p>
+                                    <strong>Tipo de comida:</strong> Mariscos<br>
+                                    <strong>Ubicación:</strong> Barrio de Dolores<br>
+                                    <strong>Horario:</strong> 9:00 AM – 5:30 PM<br>
+                                    <strong>Servicio a domicilio:</strong> Sí<br>
+                                </p>
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-primary" onclick="location.href='detalle.html?negocio=iguanas'">Leer más</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TARJETA 4 -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/patrona.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title text-center">Restaurante La Patrona</h5>
+                                <p>
+                                    <strong>Tipo de comida:</strong> Rápida<br>
+                                    <strong>Ubicación:</strong> Centro de Huetamo<br>
+                                    <strong>Horario:</strong> 11:00 AM – 11:00 PM<br>
+                                    <strong>Servicio a domicilio:</strong> Sí<br>
+                                </p>
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-primary" onclick="location.href='detalle.html?negocio=patrona'">Leer más</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <footer class="bg-dark text-white text-center py-3">
+            &copy; 2025 Huetamo Tumin | Todos los derechos reservados
+        </footer>
+    </div>
+
+</body>
+</html>

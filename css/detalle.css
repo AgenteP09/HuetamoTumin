@@ -1,0 +1,229 @@
+/* Detalle de negocio - Estilos externos para detalle.html */
+
+/* ======== FONDO GENERAL ======== */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: url('../img/fondo3.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #d7ffe7;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    margin: 0;
+    padding: 0;
+}
+
+.full-wrapper {
+    min-height: 100vh;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ======== MARCO TIPO MONITOR ======== */
+.monitor {
+    width: 100%;
+    max-width: 1200px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+}
+
+.monitor::before {
+    /* bezel / pantalla */
+    content: '';
+    position: absolute;
+    inset: 0;
+    margin: 0 auto;
+    width: 100%;
+    height: 70vh;
+    max-height: 820px;
+    background: linear-gradient(180deg, rgba(6,6,6,0.98), rgba(12,12,12,0.98));
+    border-radius: 18px;
+    box-shadow: 0 40px 90px rgba(0,0,0,0.6), 0 0 60px rgba(0,255,100,0.04) inset;
+    border: 10px solid rgba(10,10,10,0.95);
+    z-index: 0;
+    overflow: hidden;
+}
+
+.monitor::after {
+    /* stand */
+    content: '';
+    position: absolute;
+    bottom: -38px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 220px;
+    height: 26px;
+    background: linear-gradient(180deg, #0b0b0b, #222);
+    border-radius: 6px;
+    box-shadow: 0 20px 30px rgba(0,0,0,0.6);
+    z-index: 0;
+}
+
+/* small reflection under monitor to mimic table */
+.monitor .form-container::after {
+    content: '';
+    position: absolute;
+    bottom: -26px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 12px;
+    background: linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.6));
+    border-radius: 6px;
+    filter: blur(8px);
+    z-index: 1;
+}
+
+/* ======== CONTENEDOR INTERNO (pantalla) ======== */
+.form-container {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(180deg, rgba(8,8,8,0.85), rgba(6,6,6,0.6));
+    backdrop-filter: blur(4px);
+    color: #d7ffe7;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0,255,100,0.06);
+    width: 92%;
+    max-width: 1100px;
+    height: calc(70vh - 40px);
+    overflow: auto;
+}
+
+/* ======== TARJETA CRISTALINA ======== */
+.glass-card {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(0,255,150,0.06);
+    border-radius: 1rem;
+    box-shadow: 0 0 30px rgba(0,255,100,0.06);
+    transition: .35s ease;
+    text-align: left;
+    width: 100%;
+}
+
+.glass-card:hover { transform: translateY(-4px); }
+
+/* ======== TÍTULOS ======== */
+.section-title {
+    font-weight: 700;
+    font-size: 2rem;
+    color: #00ff99;
+    text-shadow: 0 0 12px rgba(0,255,150,.7);
+}
+
+.sub-header { color: #00ff99; opacity: .85; }
+
+.card-subtitle {
+    font-weight: bold;
+    color: #00ff99;
+    border-bottom: 1px solid rgba(0,255,150,0.08);
+    padding-bottom: 5px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+/* ======== LOGO ======== */
+.business-logo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00ff99;
+    padding: 4px;
+    background-color: #0f0f0f;
+    box-shadow: 0 0 30px rgba(0,255,150,0.5);
+}
+
+/* small page logo above the title */
+.page-logo {
+    width: 86px;
+    height: 86px;
+    object-fit: contain;
+    border-radius: 50%;
+    border: 3px solid rgba(0,255,150,0.12);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6), 0 0 14px rgba(0,255,100,0.06);
+}
+
+/* ======== BADGES ======== */
+.tag-badge {
+    display: inline-block;
+    background-color: #00ff99;
+    color: #000;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 50rem;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* ======== ICONOS ======== */
+.service-icon {
+    color: #00ff99;
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+/* ======== BOTONES ======== */
+.btn-action {
+    background: linear-gradient(90deg, #00c777, #00ff99);
+    color: #000;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 0 10px rgba(0,255,150,.35);
+}
+
+.btn-outline-success {
+    border-color: transparent !important;
+    background: linear-gradient(90deg, #07b55a, #18d06a);
+    color: #fff !important;
+}
+.btn-outline-success:hover { filter: brightness(0.95); transform: translateY(-2px); }
+
+.btn-outline-success:active { transform: translateY(0); }
+
+/* ======== INFORMACIÓN ======== */
+.info-row { margin-bottom: 8px; font-size: 1rem; }
+.info-row strong { color: #00ff99; }
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+    .monitor::before { height: auto; max-height: none; }
+    .form-container { height: auto; padding: 20px; }
+    .business-logo { width: 110px; height: 110px; }
+}
+
+/* subtle wood table bar at the very bottom of the page */
+body::after {
+    content: '';
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 90px;
+    background: linear-gradient(180deg, #8b5a2b, #5a3a20);
+    box-shadow: 0 -6px 24px rgba(0,0,0,0.6);
+    z-index: 0;
+    opacity: 0.85;
+}
+
+/* ======== Fondo dinámico usando la imagen del negocio ======== */
+.form-container.business-bg {
+    /* fallback gradient in case JS is disabled */
+    background-image: linear-gradient(rgba(3,3,3,0.75), rgba(3,3,3,0.55));
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: overlay;
+}
+
+.form-container.business-bg .glass-card {
+    background: rgba(0,0,0,0.45);
+}
+

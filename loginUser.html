@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma Académica - Login Usuario</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/login.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+      <style>
+        body.bg-light-green {
+            background: url('/img/fondo3.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+    </style>
+    
+</head>
+
+<body class="bg-light-green">
+
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        <div class="card p-4 p-md-5 shadow-lg login-card">
+
+            <!-- Encabezado -->
+            <div class="text-center mb-4">
+                <div class="avatar-container mx-auto mb-3">
+                    <img src="/img/logo.png" alt="Logo" class="rounded-circle avatar-img">
+                    <span class="online-indicator bg-success"></span>
+                </div>
+
+                <h4 class="text-dark">Inicio de Sesión</h4>
+                <p class="text-muted small">Accede a tu cuenta para continuar</p>
+            </div>
+
+            <!-- Formulario -->
+            <form>
+                <div class="mb-3">
+                    <label for="usuario" class="form-label small text-muted">Correo electrónico</label>
+                    <input type="email" class="form-control form-control-lg" id="usuario" placeholder="usuario@ejemplo.com" required>
+                </div>
+
+                <div class="mb-4">
+                    <label for="contrasena" class="form-label small text-muted">Contraseña</label>
+                    <input type="password" class="form-control form-control-lg" id="contrasena" placeholder="********" required>
+                </div>
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div>
+                        <input type="checkbox" id="recordar" class="form-check-input">
+                        <label for="recordar" class="form-check-label small text-muted">Recordarme</label>
+                    </div>
+                    <a href="#" class="small text-decoration-none text-primary">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <div class="d-grid mb-4">
+                    <button type="submit" class="btn btn-primary btn-lg custom-btn-green">Ingresar</button>
+                </div>
+            </form>
+
+            <!-- Texto de abajo modificado -->
+            <div class="text-center small mt-3">
+                <p class="text-success mb-2">
+                    <i class="bi bi-check-circle-fill me-1"></i>
+                    Accede para poder tener más beneficios en la aplicación
+                </p>
+                <a href="#" class="text-decoration-none text-muted small">
+                    ¿No tienes cuenta? Regístrate aquí
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

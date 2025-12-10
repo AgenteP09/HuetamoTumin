@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Negocio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: url('/img/comida.jpg');
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-container {
+            background: linear-gradient(145deg, #2a2a2a 0%, #1a1a1a 100%);
+            border-radius: 25px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+            max-width: 1300px;
+            width: 100%;
+            padding: 60px;
+            color: #fff;
+        }
+
+        .logo-preview {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #8fb546;
+            object-fit: cover;
+            margin-bottom: 15px;
+            background-color: #0f0f0f;
+        }
+
+        .title {
+            color: #8fb546;
+            font-size: 40px;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            color: #ccc;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .restaurant-badge {
+            background-color: #6b3f8a;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 22px;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        .business-name {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            color: #bbb;
+            font-size: 22px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            color: #fff;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #444;
+        }
+
+        .info-item {
+            margin-bottom: 10px;
+            font-size: 25px;
+            color: #bbb;
+        }
+
+        .service-item {
+            background-color: #333;
+            padding: 12px 20px;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            font-size: 23px;
+        }
+
+        .payment-badge {
+            background-color: #8fb546;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 23px;
+            display: inline-flex;
+            align-items: center;
+            margin-right: 10px;
+            margin-bottom: 12px;
+        }
+
+        .btn-green {
+            background-color: #8fb546;
+            color: white;
+            border: none;
+            padding: 18px 35px;
+            border-radius: 30px;
+            font-size: 24px;
+            font-weight: bold;
+            transition: all 0.3s;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .btn-outline-green {
+            background-color: transparent;
+            color: #8fb546;
+            border: 3px solid #8fb546;
+            padding: 18px 35px;
+            border-radius: 30px;
+            font-size: 24px;
+            font-weight: bold;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        /* ⭐ Estrellas */
+        .star-rating i {
+            font-size: 40px;
+            cursor: pointer;
+            color: #555;
+            transition: 0.2s;
+        }
+
+        .star-rating i.active {
+            color: #FFD700;
+        }
+
+        textarea {
+            background-color: #222;
+            color: #ddd;
+            border: 2px solid #444;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card-container">
+    <div class="logo-section text-center">
+        <img id="logoPreview" src="/img/entronque.jpg" class="logo-preview" alt="Logo del Negocio">
+        <h1 class="title">EL ENTRONQUE</h1>
+        <p class="subtitle">Comida típica de Tierra Caliente y especialidades regionales</p>
+    </div>
+
+    <div class="restaurant-badge">
+        <i class="fas fa-utensils"></i> Restaurante | Cocina Regional | Tierra Caliente
+    </div>
+
+    <div class="business-name">El Entronque - Delicias Regionales</div>
+    <p class="description">
+        Ofrecemos platillos típicos de Tierra Caliente, desde tacos, frijoles, guisos tradicionales y bebidas regionales. ¡Ven y disfruta de una experiencia gastronómica auténtica!
+    </p>
+
+    <div class="row">
+        <!-- Contacto -->
+        <div class="col-md-4 mb-4">
+            <div class="section-title">Contacto y Ubicación</div>
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i> Av. Madero Norte Col. Cutzeo #213, Huetamo, Michoacán</div>
+            <div class="info-item"><i class="fas fa-phone"></i> +52 435 112 8543</div>
+            <div class="info-item"><i class="fas fa-globe"></i> <a href="#">www.elentronque.com.mx</a></div>
+            <div class="info-item"><i class="fas fa-envelope"></i> contacto@elentronque.com.mx</div>
+        </div>
+
+        <!-- Servicios -->
+        <div class="col-md-4 mb-4">
+            <div class="section-title">Horario y Servicios</div>
+            <div class="service-item"><i class="fas fa-check-circle" style="color: #8fb546;"></i> Servicio en sala</div>
+            <div class="service-item"><i class="fas fa-check-circle" style="color: #8fb546;"></i> Para llevar</div>
+            <div class="service-item"><i class="fas fa-check-circle" style="color: #8fb546;"></i> Entrega a domicilio</div>
+            <div class="service-item"><i class="fas fa-clock" style="color: #8fb546;"></i> 10:00 AM - 10:00 PM</div>
+        </div>
+
+        <!-- Pagos -->
+        <div class="col-md-4 mb-4">
+            <div class="section-title">Opciones y Pago</div>
+            <div class="info-item"><i class="fas fa-utensils"></i> Platillos veganos y vegetarianos</div>
+            <div class="info-item"><i class="fas fa-leaf"></i> Menú saludable</div>
+            <div class="info-item"><i class="fas fa-globe"></i> <a href="#">Menú en línea</a></div>
+            <div class="mt-3">
+                <div class="payment-badge"><i class="fas fa-credit-card"></i> Tarjetas</div>
+                <div class="payment-badge"><i class="fas fa-money-bill-wave"></i> Efectivo</div>
+                <div class="payment-badge"><i class="fas fa-mobile-alt"></i> Transferencia</div>
+                <div class="payment-badge"><i class="fas fa-truck"></i> Envío</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botones -->
+    <div class="row mt-4">
+        <div class="col-md-6 mb-3">
+            <button class="btn-green"><i class="fas fa-map"></i> Ver en el Mapa</button>
+        </div>
+        <div class="col-md-6 mb-3">
+            <button class="btn-outline-green"><i class="fab fa-whatsapp"></i> WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- ⭐ NUEVA SECCIÓN: Comentarios y Calificación -->
+    <div class="mt-5">
+        <div class="section-title">Deja tu Opinión</div>
+
+        <!-- Estrellas -->
+        <div class="star-rating mb-3">
+            <i class="fa-solid fa-star" data-value="1"></i>
+            <i class="fa-solid fa-star" data-value="2"></i>
+            <i class="fa-solid fa-star" data-value="3"></i>
+            <i class="fa-solid fa-star" data-value="4"></i>
+            <i class="fa-solid fa-star" data-value="5"></i>
+        </div>
+
+        <!-- Comentario -->
+        <textarea class="form-control mb-3" rows="4" placeholder="Escribe tu comentario..."></textarea>
+
+        <button class="btn-green"><i class="fas fa-paper-plane"></i> Enviar Opinión</button>
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // ⭐ Script para activar las estrellas
+    const stars = document.querySelectorAll(".star-rating i");
+
+    stars.forEach(star => {
+        star.addEventListener("click", () => {
+            let rating = star.getAttribute("data-value");
+
+            stars.forEach(s => {
+                s.classList.remove("active");
+                if (s.getAttribute("data-value") <= rating) {
+                    s.classList.add("active");
+                }
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
